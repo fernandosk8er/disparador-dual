@@ -1,0 +1,22 @@
+# ==================================================================
+# PLANTILLA DE CREDENCIALES  ->  renombrar a  .env
+# ==================================================================
+# 1. Completá los valores despues del "=" (sin comillas, sin espacios).
+# 2. Renombrá este archivo a  .env  y ponelo al lado de los scripts.
+# 3. NUNCA lo subas a un zip ni a git. Agregá  .env  a tu .gitignore.
+#
+# Nota de seguridad: la password deivyscodm que aparecio en texto plano
+# en el zip del capturador quedo comprometida. Cambiala en IQ Option
+# antes de operar y usá la nueva aca.
+# ==================================================================
+
+# ---- Cuenta 1 (la tuya) ----
+IQ_EMAIL=tu_email@ejemplo.com
+IQ_PASSWORD=tu_password
+
+# ---- Cuenta 2 (tu primo) ----
+IQ_EMAIL_2=email_primo@ejemplo.com
+IQ_PASSWORD_2=password_primo
+
+# ---- Activo a operar ----
+IQ_ACTIVO=EURUSD-OTC
